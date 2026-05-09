@@ -1,0 +1,8 @@
+﻿科室编码|科室名称
+INTERNAL|Internal Medicine
+SURGERY|Surgery
+ORTHOPEDICS|Orthopedics
+PEDIATRICS|Pediatrics
+EMERGENCY|Emergency
+CARDIO|Cardiology
+

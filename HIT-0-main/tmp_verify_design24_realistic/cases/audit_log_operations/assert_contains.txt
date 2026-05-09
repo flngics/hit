@@ -1,0 +1,10 @@
+登录成功。
+可用号源：
+创建普通门诊挂号成功：
+[操作审计日志]
+LOGIN
+CREATE_REGISTRATION
+ADMIN001
+ADMIN
+REGISTRATION
+SUCCESS

@@ -1,0 +1,26 @@
+1
+ADMIN001
+his2026
+1
+1
+P000001
+0
+INTERNAL
+2026-05-10
+1
+0
+2
+1
+NK001
+1
+fever
+viral cold
+drink water
+2
+CONS0001
+1
+blood test
+8.00
+0
+0
+0

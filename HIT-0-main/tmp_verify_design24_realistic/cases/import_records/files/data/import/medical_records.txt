@@ -1,0 +1,6 @@
+type|patient_id|doctor_id|department|appointment_at|slot_start_hour|slot_end_hour|registered_at|emergency|amount_cents|status_note|active
+REGISTRATION|P000001|NK001|INTERNAL|2026-04-24 08:00:00|8|9|2026-04-24 08:00:00|0|2000||1
+type|patient_id|doctor_id|department|created_at|chief_complaint|diagnosis|advice|amount_cents|active
+CONSULTATION|P000001|NK001|INTERNAL|2026-04-24 08:00:30|fever and cough|upper respiratory infection|rest at home|0|1
+type|patient_id|doctor_id|department|created_at|exam_item|exam_result|amount_cents|active
+EXAM|P000001|NK001|INTERNAL|2026-04-24 08:01:30|blood test|WBC slightly high|800|1

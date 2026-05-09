@@ -1,0 +1,11 @@
+读取已保存信息成功：
+runtime data loaded
+文件 | 行数
+patients.txt | 187
+inpatients.txt | 31
+缺失文件数：0
+患者费用清单：
+CONS-71
+当前住院患者报表：
+IP0001
+2026-05-01 10:21:00

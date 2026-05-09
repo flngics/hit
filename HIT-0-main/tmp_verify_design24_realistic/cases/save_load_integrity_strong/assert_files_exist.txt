@@ -1,0 +1,9 @@
+data/runtime/patients.txt
+data/runtime/doctors.txt
+data/runtime/registrations.txt
+data/runtime/consultations.txt
+data/runtime/exams.txt
+data/runtime/prescriptions.txt
+data/runtime/drugs.txt
+data/runtime/beds.txt
+data/runtime/inpatients.txt

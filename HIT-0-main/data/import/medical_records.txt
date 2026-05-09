@@ -1,0 +1,6 @@
+﻿记录类型|患者ID|医生ID|科室|日期|开始小时|结束小时|是否急诊|金额分|主诉|诊断|医嘱|检查项目|药品项目|来源记录ID|时间戳
+REGISTRATION|P000001|NK001|INTERNAL|2026-04-24 08:00:00|8|9|2026-04-24 08:00:00|0|2000||1
+type|patient_id|doctor_id|department|created_at|chief_complaint|diagnosis|advice|amount_cents|active
+CONSULTATION|P000001|NK001|INTERNAL|2026-04-24 08:00:30|fever and cough|upper respiratory infection|rest at home|0|1
+type|patient_id|doctor_id|department|created_at|exam_item|exam_result|amount_cents|active
+EXAM|P000001|NK001|INTERNAL|2026-04-24 08:01:30|blood test|WBC slightly high|800|1
